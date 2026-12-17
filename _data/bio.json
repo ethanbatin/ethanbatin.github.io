@@ -5,7 +5,7 @@
     "picture": "https://github.com/ethanbatin.png",
     "email": "ebatin@hawaii.edu",
     "phone": "808-383-7279",
-    "website": "https://ethanbatitn.github.io",
+    "website": "https://ethanbatin.github.io",
     "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii at Manoa.",
     "location": {
       "address": "",
@@ -18,12 +18,12 @@
       {
         "network": "github",
         "username": "ethanbatin",
-        "url": "[http://github.com/ethanbatin](http://github.com/ethanbatin)"
+        "url": "https://github.com/ethanbatin"
       },
       {
         "network": "linkedin",
         "username": "ebatin",
-        "url": "[http://linkedin.com/in/ebatin](http://linkedin.com/in/ebatin)"
+        "url": "https://www.linkedin.com/in/ebatin/"
       }
     ]
   },
