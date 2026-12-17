@@ -7,9 +7,9 @@ title: "Manoa Forums"
 date: 2026-12-12
 published: true
 labels:
-  - HTML
-  - CSS
-  - JavaScript
+  - nextjs
+  - ICS 314
+  - UH Manoa
 summary: "A web application made by Ethan Batin, Tyler Gabriel Lasquero, Raphael Rios and Skyler Remata"
 ---
 
