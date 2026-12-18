@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: uhm.png
+image: images/uhm.png
 
 title: "Manoa Forums"
 date: 2026-12-12
@@ -14,5 +14,7 @@ summary: "A web application made by Ethan Batin, Tyler Gabriel Lasquero, Raphael
 ---
 
 This is our final project for ICS 314 (Fall 2026; Section 1) instructed by Italo de Oliveira Santos at UH Manoa.
+
+Manoa Forums is a web application that uses nextjs to host discussion for students and anyone else in UH Manoa.
 
 [Repository for this project.](https://github.com/manoa-ics-forum/manoa-forums)
