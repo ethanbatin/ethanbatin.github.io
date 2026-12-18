@@ -143,6 +143,22 @@ header.navbar {
   background: var(--tf-primary-light);
 }
 
+.project-card .card-body {
+  min-height: 225px;
+}
+
+.project-card .card-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-card .card-title small {
+  flex: 0 0 auto;
+}
+
 .badge {
   color: var(--tf-primary-dark);
   font-weight: 600;
@@ -307,6 +323,18 @@ footer.navbar {
 
   .project-card-image {
     height: 210px;
+  }
+
+  .project-card > .row > [class*="col-"] {
+    width: 100%;
+  }
+
+  .project-card .card-body {
+    min-height: 0;
+  }
+
+  .project-card .card-title {
+    align-items: flex-start;
   }
 
   .project-detail__header {
