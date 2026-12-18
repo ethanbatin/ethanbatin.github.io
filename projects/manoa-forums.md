@@ -10,11 +10,11 @@ labels:
   - nextjs
   - ICS 314
   - UH Manoa
-summary: "A web application made by Ethan Batin, Tyler Gabriel Lasquero, Raphael Rios and Skyler Remata"
+summary: "A Next.js discussion platform for UH Manoa students, developed collaboratively with Tyler Lasquero, Raphael Rios, and Skyler Remata."
 ---
 
-This is our final project for ICS 314 (Fall 2026; Section 1) instructed by Italo de Oliveira Santos at UH Manoa.
+This was our final project for ICS 314 (Fall 2026, Section 1), instructed by Italo de Oliveira Santos at UH Manoa.
 
-Manoa Forums is a web application that uses nextjs to host discussion for students and anyone else in UH Manoa.
+Manoa Forums is a Next.js web application that provides a shared space for UH Manoa students and the broader campus community to ask questions, share information, and discuss campus topics.
 
-[Repository for this project.](https://github.com/manoa-ics-forum/manoa-forums)
+[View the source code on GitHub](https://github.com/manoa-ics-forum/manoa-forums).

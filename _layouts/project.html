@@ -3,6 +3,18 @@ layout: home
 ---
 
 <div class="container py-4">
-  <h1 class="display-4">{{ page.title }}</h1>
- {{ content }}
+  <article class="project-detail">
+    <header class="project-detail__header">
+      {% if page.image %}
+      <img src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title }}" class="project-detail__image">
+      {% endif %}
+      <div>
+        <h1 class="display-4 mb-2">{{ page.title }}</h1>
+        {% if page.summary %}<p class="lead mb-0">{{ page.summary }}</p>{% endif %}
+      </div>
+    </header>
+    <div class="project-detail__content">
+      {{ content }}
+    </div>
+  </article>
 </div>

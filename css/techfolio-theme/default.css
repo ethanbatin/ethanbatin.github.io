@@ -7,13 +7,51 @@
 /* See https://getbootstrap.com/docs/5.2/customize/css-variables/#root-variables for variables to override. */
 :root {
   --bs-font-sans-serif: "Open Sans", sans-serif;
-  --bs-link-color: var(--bs-blue);
-  --tf-pill-bg: var(--bs-gray);
-  --tf-icon-fill: var(--bs-gray);
-  --tf-icon-hover: var(--bs-gray-500);
-  --tf-page-bg-color: var(--bs-white);
-  --tf-footer-bg-color: var(--bs-gray-200);
-  --tf-projects-bg-color: var(--bs-gray-100);
+  --bs-link-color: #004953;
+  --tf-primary: #004953;
+  --tf-primary-dark: #00353d;
+  --tf-primary-light: #e8f1f2;
+  --tf-accent: #d4a72c;
+  --tf-pill-bg: #dcebee;
+  --tf-icon-fill: #004953;
+  --tf-icon-hover: #d4a72c;
+  --tf-page-bg-color: #ffffff;
+  --tf-footer-bg-color: #edf3f4;
+  --tf-projects-bg-color: #f4f8f8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #183135;
+  background: var(--tf-page-bg-color);
+}
+
+main,
+body > .container {
+  min-height: 60vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.navbar-brand {
+  color: var(--tf-primary);
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--bs-link-color);
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+a:hover {
+  color: var(--tf-primary-dark);
 }
 
 /* Format social media icons */
@@ -30,8 +68,36 @@
   fill: var(--tf-icon-hover);
 }
 
-a {
-  text-decoration: none;
+.navbar {
+  min-height: 64px;
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 0 rgba(0, 73, 83, 0.12);
+}
+
+header.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+
+.navbar-brand {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #38565a;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.45rem;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--tf-primary);
+  background: var(--tf-primary-light);
 }
 
 @media (max-width: 500px) {
@@ -50,6 +116,64 @@ a {
   border-top: none;
 }
 
+.card {
+  border: 1px solid rgba(0, 73, 83, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(24, 49, 53, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 73, 83, 0.28);
+  box-shadow: 0 14px 34px rgba(24, 49, 53, 0.12);
+}
+
+.card-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+}
+
+.project-card-image {
+  width: 100%;
+  height: 225px;
+  object-fit: cover;
+  object-position: center;
+  background: var(--tf-primary-light);
+}
+
+.badge {
+  color: var(--tf-primary-dark);
+  font-weight: 600;
+  padding: 0.45rem 0.65rem;
+}
+
+.btn-outline-dark {
+  color: var(--tf-primary);
+  border-color: var(--tf-primary);
+  border-radius: 999px;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:focus {
+  color: #ffffff;
+  border-color: var(--tf-primary);
+  background: var(--tf-primary);
+  box-shadow: 0 5px 14px rgba(0, 73, 83, 0.18);
+}
+
+.tf-social {
+  fill: var(--tf-icon-fill);
+}
+
+.tf-social:hover {
+  fill: var(--tf-icon-hover);
+  transform: translateY(-2px);
+}
+
 .essay-page {
   color: #172033;
   font-family: "Montserrat", sans-serif;
@@ -64,7 +188,7 @@ a {
 
 .essay-page__title {
   margin: 0 0 10px;
-  color: #136c14;
+  color: var(--tf-primary);
   font-size: clamp(2.75rem, 5vw, 4.25rem);
   font-weight: 300;
   line-height: 1.2;
@@ -92,7 +216,7 @@ a {
 .essay-page__content h3,
 .essay-page__content h4,
 .essay-page__content h5 {
-  color: #136c14;
+  color: var(--tf-primary);
   font-weight: 600;
 }
 
@@ -106,6 +230,57 @@ a {
   margin-bottom: 1rem;
 }
 
+.hero-profile {
+  max-width: 280px;
+  border: 5px solid #ffffff;
+  box-shadow: 0 12px 34px rgba(0, 73, 83, 0.18);
+}
+
+.about-summary {
+  max-width: 760px;
+  line-height: 1.75;
+}
+
+footer.navbar {
+  border-bottom: 0;
+  background-color: var(--tf-footer-bg-color) !important;
+  box-shadow: 0 -1px 0 rgba(0, 73, 83, 0.12);
+}
+
+.project-detail {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.project-detail__header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(0, 73, 83, 0.12);
+}
+
+.project-detail__image {
+  width: 180px;
+  height: 180px;
+  flex: 0 0 180px;
+  border: 1px solid rgba(0, 73, 83, 0.12);
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 12px 28px rgba(24, 49, 53, 0.1);
+}
+
+.project-detail__content {
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.project-detail__content a {
+  font-weight: 600;
+  border-bottom: 1px solid rgba(0, 73, 83, 0.35);
+}
+
 @media (max-width: 600px) {
   .essay-page__container {
     width: calc(100% - 32px);
@@ -113,5 +288,38 @@ a {
 
   .essay-page__content {
     font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    min-height: 56px;
+  }
+
+  .navbar-nav {
+    gap: 0.1rem;
+  }
+
+  .nav-link {
+    padding: 0.4rem 0.45rem;
+    font-size: 0.9rem;
+  }
+
+  .project-card-image {
+    height: 210px;
+  }
+
+  .project-detail__header {
+    align-items: flex-start;
+  }
+
+  .project-detail__image {
+    width: 96px;
+    height: 96px;
+    flex-basis: 96px;
+  }
+
+  .display-4 {
+    font-size: calc(1.8rem + 2vw);
   }
 }
