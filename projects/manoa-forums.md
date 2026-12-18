@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: images/uhm.png
+image: img/uhm.png
 
 title: "Manoa Forums"
 date: 2026-12-12
